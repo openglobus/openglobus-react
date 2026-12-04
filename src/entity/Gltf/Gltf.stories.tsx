@@ -88,14 +88,14 @@ const meta: Meta<GltfStoryArgs> = {
         wheelSpeed: {
             control: {type: 'range', min: 0, max: 200, step: 1},
             description: 'Wheel rotation speed (°/s)',
-            defaultValue: 20
+            table: {defaultValue: {summary: '20'}}
         },
-        cam0BaseYaw: {control: {type: 'range', min: -180, max: 180, step: 1}, defaultValue: 145},
-        cam0JointYaw: {control: {type: 'range', min: -180, max: 180, step: 1}, defaultValue: 0},
-        cam0HeadPitch: {control: {type: 'range', min: -90, max: 90, step: 1}, defaultValue: 0},
-        scanerBaseYaw: {control: {type: 'range', min: -180, max: 180, step: 1}, defaultValue: 90},
-        scanerLink1Pitch: {control: {type: 'range', min: -180, max: 180, step: 1}, defaultValue: 90},
-        scanerJointPitch: {control: {type: 'range', min: -180, max: 180, step: 1}, defaultValue: 90},
+        cam0BaseYaw: {control: {type: 'range', min: -180, max: 180, step: 1}, table: {defaultValue: {summary: '145'}}},
+        cam0JointYaw: {control: {type: 'range', min: -180, max: 180, step: 1}, table: {defaultValue: {summary: '0'}}},
+        cam0HeadPitch: {control: {type: 'range', min: -90, max: 90, step: 1}, table: {defaultValue: {summary: '0'}}},
+        scanerBaseYaw: {control: {type: 'range', min: -180, max: 180, step: 1}, table: {defaultValue: {summary: '90'}}},
+        scanerLink1Pitch: {control: {type: 'range', min: -180, max: 180, step: 1}, table: {defaultValue: {summary: '90'}}},
+        scanerJointPitch: {control: {type: 'range', min: -180, max: 180, step: 1}, table: {defaultValue: {summary: '90'}}},
     }
 };
 
