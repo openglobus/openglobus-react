@@ -63,7 +63,7 @@ const Label: React.FC<LabelParams> = ({
 
     useEffect(() => {
         if (typeof isRTL === 'boolean' && labelRef.current) {
-            labelRef.current?.setRtl(isRTL)
+            labelRef.current.isRtl = isRTL
         }
     }, [isRTL]);
 
