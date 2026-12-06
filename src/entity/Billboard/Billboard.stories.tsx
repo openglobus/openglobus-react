@@ -28,7 +28,9 @@ export const Default: Story = {
         },
         size: {
             description: 'Size of the billboard in pixels',
-            defaultValue: [30, 30],
+            table: {
+                defaultValue: {summary: '[30, 30]'}
+            },
         },
         color: {
             description: 'Color of the billboard',
@@ -49,7 +51,6 @@ export const Default: Story = {
         },
         offset: {
             description: 'Offset of the billboard in pixels',
-            defaultValue: [0, 0],
             table: {
                 type: {summary: '[number, number]'},
                 defaultValue: {summary: '[0, 0]'},
@@ -57,7 +58,9 @@ export const Default: Story = {
         },
         visibility: {
             description: 'Visibility of the billboard',
-            defaultValue: true,
+            table: {
+                defaultValue: {summary: 'true'}
+            },
             control: {
                 type: 'boolean'
             }
